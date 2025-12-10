@@ -9,31 +9,27 @@
     "label": "Jezik"
   },
   "header": {
-    "logoAlt": "Korak Servis Logo", 
+    "logoAlt": "Korak Servis Logo",
     "toggleAriaLabel": "dugme izbornika",
     "links": [
-      { "name": "Početna", 
-        "href": "#home" 
+      { "name": "Početna", "href": "#home" },
+      { "name": "O nama", "href": "#about" },
+      {
+        "name": "Zašto odabrati nas",
+        "href": "#why-choose-us"
       },
-      { "name": "O nama", 
-         "href": "#about"
+      {
+        "name": "Usluge",
+        "href": "#services"
       },
-      { 
-        "name": "Zašto odabrati nas", 
-        "href": "#why-choose-us" 
+      {
+        "name": "Izvedeni radovi",
+        "href": "#executed-works"
       },
-      { 
-       "name": "Usluge",
-       "href": "#services"
-      },
-      { 
-       "name": "Izvedeni radovi",
-       "href": "#executed-works" 
-      },
-  
-      { 
-      "name": "Kontakt", 
-      "href": "#contact" 
+
+      {
+        "name": "Kontakt",
+        "href": "#contact"
       }
     ]
   },
@@ -45,7 +41,7 @@
   },
   "about": {
     "title": "O Korak Servisu",
-    "firstSubtitle": "S godinama iskustva u industriji, Korak Servis se etablirao kao pouzdan pružatelj profesionalnih električnih i sigurnosnih rješenja za stambene i poslovne klijente.",
+    "firstSubtitle": "S godinama iskustva u industriji, Korak Servis se predstavlja kao pouzdan pružatelj profesionalnih električnih i sigurnosnih rješenja za stambene i poslovne klijente.",
     "secondSubtitle": "Naši tehničari predani su pružanju vrhunskih usluga, koristeći najnovije alate i tehnologije kako bi osigurali vaše potpuno zadovoljstvo.",
     "thirdSubtitle": "Ponosimo se našom pouzdanošću, pažnjom na detalje i predanošću sigurnosti u svakom projektu koji preuzimamo.",
     "linkText": "Kontaktirajte nas već danas",
@@ -73,141 +69,139 @@
   },
   "services": {
     "title": "Naše usluge",
-    "subtitle": "Sveobuhvatna rješenja za vaš dom ili posao", 
-    "list": 
-      [
-  {
-    "id": "1",
-    "title": "elektroinstalacijski radovi",
+    "subtitle": "Sveobuhvatna rješenja za vaš dom ili posao",
     "list": [
-      "Stambene i poslovne instalacije",
-      "Ugradnja i nadogradnja rasvjete",
-      "Nadogradnja i popravak razvodnih ormara",
-      "Ugradnja punionica za električna vozila",
-      "Dijagnostika kvarova i održavanje"
-    ]
-  },
-  {
-    "id": "2",
-    "title": "hidroizolacijske usluge",
-    "list": [
-      "Hidroizolacija podruma i temelja",
-      "Zaštita krova i zidova od vlage",
-      "Unutarnja i vanjska rješenja",
-      "Prevencija plijesni i gljivica",
-      "Ugradnja energetski učinkovitih barijera"
-    ]
-  },
-  {
-    "id": "3",
-    "title": "ugradnja sigurnosnih sustava",
-    "list": [
-      "Pametni kućni sigurnosni sustavi",
-      "Postavljanje CCTV kamera",
-      "Senzori pokreta i alarmi",
-      "Senzori na vratima i prozorima",
-      "Daljinsko nadgledanje i mobilna upozorenja"
-    ]
-  }
-],
-"linkText": "Saznajte više"
+      {
+        "id": "1",
+        "title": "elektroinstalacijski radovi",
+        "list": [
+          "Stambene i poslovne instalacije",
+          "Ugradnja i nadogradnja rasvjete",
+          "Nadogradnja i popravak razvodnih ormara",
+          "Ugradnja punionica za električna vozila",
+          "Dijagnostika kvarova i održavanje"
+        ]
+      },
+      {
+        "id": "2",
+        "title": "hidroizolacijske usluge",
+        "list": [
+          "Hidroizolacija podruma i temelja",
+          "Zaštita krova i zidova od vlage",
+          "Unutarnja i vanjska rješenja",
+          "Prevencija plijesni i gljivica",
+          "Ugradnja energetski učinkovitih barijera"
+        ]
+      },
+      {
+        "id": "3",
+        "title": "ugradnja sigurnosnih sustava",
+        "list": [
+          "Pametni kućni sigurnosni sustavi",
+          "Postavljanje CCTV kamera",
+          "Senzori pokreta i alarmi",
+          "Senzori na vratima i prozorima",
+          "Daljinsko nadgledanje i mobilna upozorenja"
+        ]
+      }
+    ],
+    "linkText": "Saznajte više"
   },
   "executedWorks": {
     "title": "Naši izvedeni radovi",
     "subtitle": "Prikaz naših uspješnih instalacija i rješenja",
     "list": [
-  { 
-    "id": "1",
-    "imageSource": "/photo-1.jpg",
-    "imageAlt": "Izvedeni komercijalni radovi",
-    "title": "Industrijska hidroizolacija",
-    "description": "Sveobuhvatna hidroizolacija podruma industrijskog objekta",
-    "year": "2023"
-  },
-  {
-    "id": "2",
-    "imageSource": "/photo-2.jpg",
-    "imageAlt": "Izvedeni stambeni radovi",
-    "title": "Industrijska hidroizolacija",
-    "description": "Sveobuhvatna hidroizolacija balkona",
-    "year": "2022"
-  },
-  {
-    "id": "3",
-    "imageSource": "/photo-3.jpg",
-    "imageAlt": "Izvedeni hidroizolacijski radovi",
-    "title": "Industrijska hidroizolacija",
-    "description": "Sveobuhvatna hidroizolacija mosta",
-    "year": "2021"
-  },
-  {
-    "id": "4",
-    "imageSource": "/photo-4.jpg",
-    "imageAlt": "Izvedeni komercijalni radovi",
-    "title": "Industrijska hidroizolacija",
-    "description": "Sveobuhvatna hidroizolacija podruma industrijskog objekta",
-    "year": "2023"
-  },
-  {
-    "id": "5",
-    "imageSource": "/photo-5.jpg",
-    "imageAlt": "Izvedeni stambeni sigurnosni sustav",
-    "title": "Stambeni sigurnosni sustav",
-    "description": "Pametni kućni sigurnosni sustav s CCTV-om i mobilnim nadzorom",
-    "year": "2022"
-  },
-  {
-    "id": "6",
-    "imageSource": "/photo-6.jpg",
-    "imageAlt": "Izvedeni stambeni radovi",
-    "title": "Stambeni sigurnosni sustav",
-    "description": "Pametni kućni sigurnosni sustav s CCTV-om i mobilnim nadzorom",
-    "year": "2021"
-  },
-  {
-    "id": "7",
-    "imageSource": "/photo-7.jpg",
-    "imageAlt": "Izvedeni komercijalni radovi",
-    "title": "Stambeni sigurnosni sustav",
-    "description": "Pametni kućni sigurnosni sustav s CCTV-om i mobilnim nadzorom",
-    "year": "2023"
-  },
-  {
-    "id": "8",
-    "imageSource": "/photo-8.jpg",
-    "imageAlt": "Izvedeni stambeni radovi",
-    "title": "Stambeni sigurnosni sustav",
-    "description": "Pametni kućni sigurnosni sustav s CCTV-om i mobilnim nadzorom",
-    "year": "2022"
-  },
-  {
-    "id": "9",
-    "title": "Komercijalne instalacije",
-    "description": "Potpuna ugradnja električnog sustava za poslovni kompleks površine 50.000 m²",
-    "imageSource": "/photo-9.jpg",
-    "imageAlt": "Izvedeni elektro radovi",
-    "year": "2021"
-  },
-  {
-    "id": "10",
-    "title": "Komercijalne instalacije",
-    "description": "Potpuna ugradnja električnog sustava za poslovni kompleks površine 50.000 m²",
-    "imageSource": "/photo-11.jpg",
-    "imageAlt": "Izvedeni komercijalni radovi",
-    "year": "2022"
-  },
-  {
-    "id": "11",
-    "title": "Komercijalne instalacije",
-    "description": "Potpuna ugradnja električnog sustava za poslovni kompleks površine 50.000 m²",
-    "imageSource": "/photo-12.jpg",
-    "imageAlt": "Izvedeni komercijalni radovi",
-    "year": "2021"
-  }
-]
-,
-"executedYearText": "Završeno",
-"openModalText": "Pogledaj sliku",
+      {
+        "id": "1",
+        "imageSource": "/photo-1.jpg",
+        "imageAlt": "Izvedeni komercijalni radovi",
+        "title": "Industrijska hidroizolacija",
+        "description": "Sveobuhvatna hidroizolacija podruma industrijskog objekta",
+        "year": "2023"
+      },
+      {
+        "id": "2",
+        "imageSource": "/photo-2.jpg",
+        "imageAlt": "Izvedeni stambeni radovi",
+        "title": "Industrijska hidroizolacija",
+        "description": "Sveobuhvatna hidroizolacija balkona",
+        "year": "2022"
+      },
+      {
+        "id": "3",
+        "imageSource": "/photo-3.jpg",
+        "imageAlt": "Izvedeni hidroizolacijski radovi",
+        "title": "Industrijska hidroizolacija",
+        "description": "Sveobuhvatna hidroizolacija mosta",
+        "year": "2021"
+      },
+      {
+        "id": "4",
+        "imageSource": "/photo-4.jpg",
+        "imageAlt": "Izvedeni komercijalni radovi",
+        "title": "Industrijska hidroizolacija",
+        "description": "Sveobuhvatna hidroizolacija podruma industrijskog objekta",
+        "year": "2023"
+      },
+      {
+        "id": "5",
+        "imageSource": "/photo-5.jpg",
+        "imageAlt": "Izvedeni stambeni sigurnosni sustav",
+        "title": "Stambeni sigurnosni sustav",
+        "description": "Pametni kućni sigurnosni sustav s CCTV-om i mobilnim nadzorom",
+        "year": "2022"
+      },
+      {
+        "id": "6",
+        "imageSource": "/photo-6.jpg",
+        "imageAlt": "Izvedeni stambeni radovi",
+        "title": "Stambeni sigurnosni sustav",
+        "description": "Pametni kućni sigurnosni sustav s CCTV-om i mobilnim nadzorom",
+        "year": "2021"
+      },
+      {
+        "id": "7",
+        "imageSource": "/photo-7.jpg",
+        "imageAlt": "Izvedeni komercijalni radovi",
+        "title": "Stambeni sigurnosni sustav",
+        "description": "Pametni kućni sigurnosni sustav s CCTV-om i mobilnim nadzorom",
+        "year": "2023"
+      },
+      {
+        "id": "8",
+        "imageSource": "/photo-8.jpg",
+        "imageAlt": "Izvedeni stambeni radovi",
+        "title": "Stambeni sigurnosni sustav",
+        "description": "Pametni kućni sigurnosni sustav s CCTV-om i mobilnim nadzorom",
+        "year": "2022"
+      },
+      {
+        "id": "9",
+        "title": "Komercijalne instalacije",
+        "description": "Potpuna ugradnja električnog sustava za poslovni kompleks površine 50.000 m²",
+        "imageSource": "/photo-9.jpg",
+        "imageAlt": "Izvedeni elektro radovi",
+        "year": "2021"
+      },
+      {
+        "id": "10",
+        "title": "Komercijalne instalacije",
+        "description": "Potpuna ugradnja električnog sustava za poslovni kompleks površine 50.000 m²",
+        "imageSource": "/photo-11.jpg",
+        "imageAlt": "Izvedeni komercijalni radovi",
+        "year": "2022"
+      },
+      {
+        "id": "11",
+        "title": "Komercijalne instalacije",
+        "description": "Potpuna ugradnja električnog sustava za poslovni kompleks površine 50.000 m²",
+        "imageSource": "/photo-12.jpg",
+        "imageAlt": "Izvedeni komercijalni radovi",
+        "year": "2021"
+      }
+    ],
+    "executedYearText": "Završeno",
+    "openModalText": "Pogledaj sliku",
     "imageAlt": "Izvedeni rad – u punoj veličini",
     "closeButtonAriaLabel": "Zatvori modalni prozor"
   },

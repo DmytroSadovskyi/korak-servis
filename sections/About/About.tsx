@@ -1,10 +1,19 @@
-import { LinkToSection } from '@/components/LinkToSection';
-import Image from 'next/image';
-import croatianLang from '@/messages/hr.json';
+import Image from "next/image";
+import { LinkToSection } from "@/components/LinkToSection";
+import croatianLang from "@/messages/hr.json";
 
 export const About = () => {
-
-const {about: {title,firstSubtitle,secondSubtitle,thirdSubtitle,linkText,imageAlt,linkHref}} = croatianLang;
+  const {
+    about: {
+      title,
+      firstSubtitle,
+      secondSubtitle,
+      thirdSubtitle,
+      linkText,
+      imageAlt,
+      linkHref,
+    },
+  } = croatianLang;
 
   return (
     <section className="about section" id="about">
@@ -15,17 +24,23 @@ const {about: {title,firstSubtitle,secondSubtitle,thirdSubtitle,linkText,imageAl
             <p>{firstSubtitle}</p>
             <p>{secondSubtitle}</p>
             <p>{thirdSubtitle}</p>
-           
-            <LinkToSection href={linkHref} className="btn">{linkText}</LinkToSection>
+
+            <LinkToSection href={linkHref} className="btn">
+              {linkText}
+            </LinkToSection>
           </div>
           <div className="about-image">
-            <Image src="/photo-14.jpg" alt={imageAlt} width={0}
-  height={0}
-  sizes="100vw"
-  style={{ width: '100%', height: 'auto' }} />
+            <Image
+              src="/photo-14.jpg"
+              alt={imageAlt}
+              width={0}
+              height={0}
+              sizes="100vw"
+              style={{ width: "100%", height: "auto" }}
+            />
           </div>
         </div>
       </div>
     </section>
   );
-}
+};
